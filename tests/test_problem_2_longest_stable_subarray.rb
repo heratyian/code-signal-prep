@@ -1,5 +1,5 @@
 require "minitest/autorun"
-require_relative "./problem_2_longest_stable_subarray"
+require_relative "../problem_2_longest_stable_subarray"
 
 class TestLongestStableSubarray < Minitest::Test
   def test_example_case
