@@ -4,9 +4,9 @@
 # You are given a binary tree represented as nested Ruby hashes:
 #
 # node = {
-# value: Integer,
-# left: node | nil,
-# right: node | nil
+#   value: Integer,
+#   left: node | nil,
+#   right: node | nil
 # }
 #
 # Determine whether the tree is a valid Binary Search Tree (BST).
@@ -18,9 +18,9 @@
 #
 # Example:
 # {
-# value: 10,
-# left: { value: 5, left: nil, right: nil },
-# right: { value: 15, left: nil, right: nil }
+#   value: 10,
+#   left: { value: 5, left: nil, right: nil },
+#   right: { value: 15, left: nil, right: nil }
 # }
 # => true
 #
