@@ -27,7 +27,27 @@
 # - Demonstrates senior-level engineering judgment
 # ==========================================================
 
+require "set"
 
 def active_users(logs, window_size)
-# TODO: Implement
+  return 0 if logs.empty?
+
+  user_ids = Set.new
+
+  current_time = logs.first[:timestamp]
+  logs.each do |log|
+    if log[:timestamp] > current_time
+      current_time = log[:timestamp]
+    end
+  end
+
+  min_timestamp = current_time - window_size
+
+  logs.each do |log|
+    next if log[:timestamp] < min_timestamp
+
+    user_ids << log[:user_id]
+  end
+
+  user_ids.length
 end
