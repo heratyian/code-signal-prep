@@ -1,5 +1,5 @@
 require "minitest/autorun"
-require_relative "./problem_3_valid_bst"
+require_relative "../problem_3_valid_bst"
 
 class TestValidBST < Minitest::Test
   def test_valid_bst

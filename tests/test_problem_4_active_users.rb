@@ -1,5 +1,5 @@
 require "minitest/autorun"
-require_relative "./problem_4_active_users"
+require_relative "../problem_4_active_users"
 
 class TestActiveUsers < Minitest::Test
   def test_example_case

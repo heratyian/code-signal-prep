@@ -1,5 +1,5 @@
 require "minitest/autorun"
-require_relative "./problem_1_top_k_frequent"
+require_relative "../problem_1_top_k_frequent"
 
 class TestTopKFrequent < Minitest::Test
   def test_basic_case

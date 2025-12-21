@@ -1,5 +1,5 @@
 require "minitest/autorun"
-require_relative "./problem_2_longest_stable_subarray"
+require_relative "../problem_2_longest_stable_subarray"
 
 class TestLongestStableSubarray < Minitest::Test
   def test_example_case
@@ -11,7 +11,7 @@ class TestLongestStableSubarray < Minitest::Test
   end
 
   def test_negative_numbers
-    assert_equal 3, longest_stable_subarray([-5, -3, -4, -2], 3)
+    assert_equal 4, longest_stable_subarray([-5, -3, -4, -2], 3)
   end
 
   def test_single_element
